@@ -1,0 +1,7 @@
+# Kept by the panel between releases
+/public/wp-content/uploads/
+/public/wp-content/cache/
+# Written by the panel
+/.env
+/.env.php
+.DS_Store
